@@ -1,0 +1,6 @@
+Name: David Ojeagbase
+Matric Number: 23CG034112
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application: https://housepriceprojectdavidojeagbase23cg034112-lykk3xmww3wqn7jrwwhi.streamlit.app/
+GitHub Repository Link: https://github.com/OjeagbaseDavid/HousePrice_Project_DavidOjeagbase_23CG034112
